@@ -1,0 +1,13 @@
+# Archivos temporales de macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Archivos temporales y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/

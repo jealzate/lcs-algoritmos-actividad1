@@ -1,0 +1,6 @@
+longitud,longitud_lcs,estado_a,tiempo_a_ms,tiempo_b_ms,tiempo_b_min_ms,tiempo_b_max_ms,tiempo_c_ms,tiempo_c_min_ms,tiempo_c_max_ms,memoria_a_kb,memoria_b_kb,memoria_c_kb,ahorro_memoria_pct
+100,55,Timeout,Timeout (> 1.0 s),0.65,0.63,0.67,0.29,0.29,0.3,No completado (Timeout),2.94,82.44,96.44
+250,148,Timeout,Timeout (> 1.0 s),3.71,3.67,3.83,1.72,1.69,1.78,No completado (Timeout),6.45,505.15,98.72
+500,292,Timeout,Timeout (> 1.0 s),14.23,14.02,14.35,6.81,6.79,6.93,No completado (Timeout),12.31,1990.93,99.38
+1000,600,RecursionError,RecursionError (pila),54.7,54.54,55.49,26.64,26.52,27.35,Límite de profundidad de recursión,24.03,7893.13,99.7
+2000,1200,RecursionError,RecursionError (pila),235.73,234.73,237.79,120.52,119.6,125.09,Límite de profundidad de recursión,47.39,32459.6,99.85

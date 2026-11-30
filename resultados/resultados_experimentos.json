@@ -1,0 +1,139 @@
+{
+    "alfabeto": "ALZTE",
+    "repeticiones_tiempo": 5,
+    "limite_tiempo_recursivo_s": 1.0,
+    "experimento_pequena_escala": [
+        {
+            "longitud": 6,
+            "longitud_lcs": 1,
+            "tiempo_a_ms": 0.065,
+            "tiempo_b_ms": 0.007,
+            "tiempo_c_ms": 0.003,
+            "memoria_a_kb": 0.516,
+            "memoria_b_kb": 0.656,
+            "memoria_c_kb": 0.477
+        },
+        {
+            "longitud": 8,
+            "longitud_lcs": 5,
+            "tiempo_a_ms": 0.159,
+            "tiempo_b_ms": 0.011,
+            "tiempo_c_ms": 0.005,
+            "memoria_a_kb": 0.821,
+            "memoria_b_kb": 0.703,
+            "memoria_c_kb": 0.865
+        },
+        {
+            "longitud": 10,
+            "longitud_lcs": 5,
+            "tiempo_a_ms": 0.842,
+            "tiempo_b_ms": 0.015,
+            "tiempo_c_ms": 0.006,
+            "memoria_a_kb": 0.86,
+            "memoria_b_kb": 0.75,
+            "memoria_c_kb": 1.178
+        },
+        {
+            "longitud": 12,
+            "longitud_lcs": 6,
+            "tiempo_a_ms": 9.335,
+            "tiempo_b_ms": 0.018,
+            "tiempo_c_ms": 0.006,
+            "memoria_a_kb": 0.927,
+            "memoria_b_kb": 0.797,
+            "memoria_c_kb": 1.554
+        },
+        {
+            "longitud": 14,
+            "longitud_lcs": 6,
+            "tiempo_a_ms": 106.951,
+            "tiempo_b_ms": 0.021,
+            "tiempo_c_ms": 0.009,
+            "memoria_a_kb": 1.02,
+            "memoria_b_kb": 0.844,
+            "memoria_c_kb": 1.991
+        }
+    ],
+    "experimento_gran_escala": [
+        {
+            "longitud": 100,
+            "longitud_lcs": 55,
+            "estado_a": "Timeout",
+            "tiempo_a_ms": "Timeout (> 1.0 s)",
+            "tiempo_b_ms": 0.65,
+            "tiempo_b_min_ms": 0.63,
+            "tiempo_b_max_ms": 0.67,
+            "tiempo_c_ms": 0.29,
+            "tiempo_c_min_ms": 0.29,
+            "tiempo_c_max_ms": 0.3,
+            "memoria_a_kb": "No completado (Timeout)",
+            "memoria_b_kb": 2.94,
+            "memoria_c_kb": 82.44,
+            "ahorro_memoria_pct": 96.44
+        },
+        {
+            "longitud": 250,
+            "longitud_lcs": 148,
+            "estado_a": "Timeout",
+            "tiempo_a_ms": "Timeout (> 1.0 s)",
+            "tiempo_b_ms": 3.71,
+            "tiempo_b_min_ms": 3.67,
+            "tiempo_b_max_ms": 3.83,
+            "tiempo_c_ms": 1.72,
+            "tiempo_c_min_ms": 1.69,
+            "tiempo_c_max_ms": 1.78,
+            "memoria_a_kb": "No completado (Timeout)",
+            "memoria_b_kb": 6.45,
+            "memoria_c_kb": 505.15,
+            "ahorro_memoria_pct": 98.72
+        },
+        {
+            "longitud": 500,
+            "longitud_lcs": 292,
+            "estado_a": "Timeout",
+            "tiempo_a_ms": "Timeout (> 1.0 s)",
+            "tiempo_b_ms": 14.23,
+            "tiempo_b_min_ms": 14.02,
+            "tiempo_b_max_ms": 14.35,
+            "tiempo_c_ms": 6.81,
+            "tiempo_c_min_ms": 6.79,
+            "tiempo_c_max_ms": 6.93,
+            "memoria_a_kb": "No completado (Timeout)",
+            "memoria_b_kb": 12.31,
+            "memoria_c_kb": 1990.93,
+            "ahorro_memoria_pct": 99.38
+        },
+        {
+            "longitud": 1000,
+            "longitud_lcs": 600,
+            "estado_a": "RecursionError",
+            "tiempo_a_ms": "RecursionError (pila)",
+            "tiempo_b_ms": 54.7,
+            "tiempo_b_min_ms": 54.54,
+            "tiempo_b_max_ms": 55.49,
+            "tiempo_c_ms": 26.64,
+            "tiempo_c_min_ms": 26.52,
+            "tiempo_c_max_ms": 27.35,
+            "memoria_a_kb": "Límite de profundidad de recursión",
+            "memoria_b_kb": 24.03,
+            "memoria_c_kb": 7893.13,
+            "ahorro_memoria_pct": 99.7
+        },
+        {
+            "longitud": 2000,
+            "longitud_lcs": 1200,
+            "estado_a": "RecursionError",
+            "tiempo_a_ms": "RecursionError (pila)",
+            "tiempo_b_ms": 235.73,
+            "tiempo_b_min_ms": 234.73,
+            "tiempo_b_max_ms": 237.79,
+            "tiempo_c_ms": 120.52,
+            "tiempo_c_min_ms": 119.6,
+            "tiempo_c_max_ms": 125.09,
+            "memoria_a_kb": "Límite de profundidad de recursión",
+            "memoria_b_kb": 47.39,
+            "memoria_c_kb": 32459.6,
+            "ahorro_memoria_pct": 99.85
+        }
+    ]
+}
